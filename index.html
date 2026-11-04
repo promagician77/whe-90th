@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>WH 90 · Anniversary Mark</title>
+<meta name="description" content="WH 90th anniversary mark: one concept direction, stress tested. Static single page.">
+<style>:root{color-scheme:light dark}*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}img,svg,video{max-width:100%;height:auto}button,input,select,textarea{font:inherit;color:inherit}table{border-collapse:collapse}[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap">
+<style>
+:root{
+ --paper:#f4f2ee; --card:#fffefc; --ink:#14161a; --ink2:#4a4f57; --ink3:#878d96;
+ --rule:#ded9d1; --rule2:#c3bcb1;
+ --ts-red:#d73647; --ts-green:#008457; --ts-blue:#005a9c; --ts-orange:#f8991d;
+ --accent:#005a9c; --accentbg:#e7eef6;
+ --warn:#8a6210; --warnbg:#f8efd9; --bad:#a73a2f; --badbg:#f8e7e4;
+ --ok:#2b6b45; --okbg:#e4f0e8;
+ --disp:"Domine",Georgia,"Times New Roman",serif;
+ --body:"Raleway",ui-sans-serif,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --paper:#111316; --card:#191c21; --ink:#eceef1; --ink2:#aeb4bc; --ink3:#7d848d;
+ --rule:#2b2f36; --rule2:#3c424b;
+ --accent:#6ea6e0; --accentbg:#15202e;
+ --warn:#d5a547; --warnbg:#2a2213; --bad:#e0827a; --badbg:#2a1715;
+ --ok:#74c094; --okbg:#152419;
+}}
+:root[data-theme="dark"]{
+ --paper:#111316; --card:#191c21; --ink:#eceef1; --ink2:#aeb4bc; --ink3:#7d848d;
+ --rule:#2b2f36; --rule2:#3c424b;
+ --accent:#6ea6e0; --accentbg:#15202e;
+ --warn:#d5a547; --warnbg:#2a2213; --bad:#e0827a; --badbg:#2a1715;
+ --ok:#74c094; --okbg:#152419;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--body);-webkit-text-size-adjust:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
+header{border-bottom:1px solid var(--rule);background:var(--card)}
+.hin{max-width:1080px;margin:0 auto;padding:13px 20px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.brand{font:600 15px var(--disp);letter-spacing:-.01em}
+.meta{font:500 11.5px var(--body);color:var(--ink3);letter-spacing:.04em;text-transform:uppercase}
+.spacer{flex:1}
+.tgl{background:none;border:1px solid var(--rule2);border-radius:999px;padding:5px 13px;font:500 12px var(--body);cursor:pointer;color:var(--ink2)}
+.tgl:hover{border-color:var(--ink3);color:var(--ink)}
+.banner{background:var(--warnbg);border:1px solid color-mix(in srgb,var(--warn) 40%,transparent);border-radius:8px;padding:10px 14px;margin:18px 0 0;font-size:13px;color:var(--ink2)}
+.banner b{color:var(--ink)}
+nav{display:flex;gap:4px;margin:20px 0 0;border-bottom:1px solid var(--rule);overflow-x:auto}
+nav button{background:none;border:0;border-bottom:2px solid transparent;padding:10px 15px;cursor:pointer;color:var(--ink3);font:600 13.5px var(--body);white-space:nowrap}
+nav button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+h2{font:600 22px/1.25 var(--disp);margin:26px 0 6px;letter-spacing:-.015em}
+h3{font:600 11px var(--body);margin:26px 0 8px;color:var(--ink3);text-transform:uppercase;letter-spacing:.1em}
+.note{color:var(--ink2);font-size:14px;margin:0 0 14px;max-width:68ch}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:22px}
+.grid{display:grid;gap:16px}
+@media(min-width:820px){.g2{grid-template-columns:1fr 1fr}.g23{grid-template-columns:1.3fr 1fr}}
+.stage{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:40px 24px;display:flex;justify-content:center;align-items:center;min-height:240px}
+.stage.dark{background:#14161a}
+.ink{fill:var(--ink)} .pap{fill:var(--paper)}
+.cap{font:500 11px var(--body);color:var(--ink3);letter-spacing:.07em;text-transform:uppercase;margin-top:9px;text-align:center}
+.row{display:flex;gap:26px;align-items:flex-end;flex-wrap:wrap;justify-content:center}
+.sizebox{text-align:center}
+.sizebox .n{font:500 10.5px var(--body);color:var(--ink3);margin-top:7px}
+table{width:100%;border-collapse:collapse;font:400 13px/1.5 var(--body)}
+th{text-align:left;font:600 10.5px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);padding:0 10px 8px;border-bottom:1px solid var(--rule2)}
+td{padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font:600 10.5px var(--body);white-space:nowrap}
+.p-ok{background:var(--okbg);color:var(--ok)}.p-warn{background:var(--warnbg);color:var(--warn)}
+.p-bad{background:var(--badbg);color:var(--bad)}.p-acc{background:var(--accentbg);color:var(--accent)}
+.swatches{display:flex;gap:0;border-radius:7px;overflow:hidden;border:1px solid var(--rule2)}
+.swatches i{display:block;height:46px;flex:1}
+.ctl{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.seg{display:inline-flex;border:1px solid var(--rule2);border-radius:999px;overflow:hidden}
+.seg button{background:none;border:0;padding:6px 14px;font:600 12px var(--body);cursor:pointer;color:var(--ink2);border-right:1px solid var(--rule)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+ul{margin:10px 0;padding-left:20px}li{margin:6px 0;color:var(--ink2);font-size:14px}li b{color:var(--ink)}
+blockquote{margin:12px 0;padding:10px 16px;border-left:2px solid var(--accent);background:var(--accentbg);font:400 13.5px/1.6 var(--body);color:var(--ink);border-radius:0 6px 6px 0}
+footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--rule);color:var(--ink3);font-size:12px}
+code{font:500 12px ui-monospace,Menlo,monospace;background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:1px 5px}
+</style>
+</head>
+<body>
+<header><div class="hin">
+ <span class="brand">WH 90</span>
+ <span class="meta">anniversary mark · concept study</span>
+ <span class="spacer"></span><button class="tgl" id="theme">dark</button>
+</div></header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <mask id="cut" maskUnits="userSpaceOnUse" x="-20" y="-20" width="400" height="300">
+  <rect x="-20" y="-20" width="400" height="300" fill="#fff"/>
+  <polyline points="188,-14 150,108 176,108 118,258" fill="none" stroke="#000"
+            stroke-width="19" stroke-linejoin="miter"/>
+ </mask>
+ <symbol id="m90" viewBox="-8 -8 316 262">
+  <g mask="url(#cut)">
+   <circle cx="90" cy="72.5" r="52.5" fill="none" stroke="currentColor" stroke-width="40"/>
+   <rect x="122.5" y="72.5" width="40" height="167.5" fill="currentColor"/>
+   <ellipse cx="228" cy="120" rx="52.5" ry="80" fill="none" stroke="currentColor" stroke-width="40"/>
+  </g>
+ </symbol>
+ <symbol id="m90s" viewBox="-8 -8 316 262">
+  <circle cx="90" cy="72.5" r="52.5" fill="none" stroke="currentColor" stroke-width="40"/>
+  <rect x="122.5" y="72.5" width="40" height="167.5" fill="currentColor"/>
+  <ellipse cx="232" cy="120" rx="52.5" ry="80" fill="none" stroke="currentColor" stroke-width="40"/>
+ </symbol>
+</defs></svg>
+
+<div class="wrap">
+<div class="banner"><b>Unsolicited concept study, built before applying.</b> One of
+three directions, taken far enough to prove the thinking. Drawn from your public
+brand only: whe.org's stylesheet and logo files. I have not seen your vector
+originals, so the bolt geometry here is matched by eye and would be set exactly
+against your source art. 4 November 2026.</div>
+
+<nav role="tablist">
+ <button role="tab" id="t1" aria-selected="true"  aria-controls="p1">The mark</button>
+ <button role="tab" id="t2" aria-selected="false" aria-controls="p2">Stress test</button>
+ <button role="tab" id="t3" aria-selected="false" aria-controls="p3">Why inherit the bolt</button>
+ <button role="tab" id="t4" aria-selected="false" aria-controls="p4">Two other directions</button>
+</nav>
+
+<!-- ============ THE MARK ============ -->
+<section id="p1" role="tabpanel" aria-labelledby="t1">
+<h2>Direction one: the inherited bolt</h2>
+<p class="note">The WH monogram already owns a lightning bolt. It is the negative
+space between the W and the H. So the 90 does not introduce a second one. It borrows
+the same bolt at the same lean, cutting the zero, and leaves the nine clean. One
+electrical reference in the whole lockup, and it is the one you already own.</p>
+
+<div class="ctl">
+ <span class="seg" id="treat">
+  <button data-t="mono" aria-pressed="true">Single colour</button>
+  <button data-t="duo">Duotone</button>
+  <button data-t="rev">Reversed</button>
+ </span>
+</div>
+
+<div class="stage" id="stage1">
+ <svg id="bigmark" width="330" height="274" viewBox="-8 -8 316 262" role="img"
+      aria-label="Ninety with a lightning bolt cut through the zero">
+  <use href="#m90" color="currentColor"/>
+ </svg>
+</div>
+
+<div class="grid g2" style="margin-top:16px">
+ <div class="card">
+  <h3 style="margin-top:0">Primary lockup</h3>
+  <svg width="100%" viewBox="0 0 520 224" role="img" aria-label="Ninety with supporting type">
+   <use href="#m90" x="16" y="8" width="210" height="174" color="currentColor"/>
+   <g fill="currentColor">
+    <rect x="252" y="26" width="2" height="116" opacity=".28"/>
+    <text x="276" y="54" font-family="Domine,Georgia,serif" font-size="25" font-weight="600">Years of</text>
+    <text x="276" y="90" font-family="Domine,Georgia,serif" font-size="25" font-weight="600">Powering</text>
+    <text x="276" y="126" font-family="Domine,Georgia,serif" font-size="25" font-weight="600">Forward</text>
+    <text x="22" y="202" font-family="Raleway,sans-serif" font-size="15" font-weight="600"
+          letter-spacing="3.4" opacity=".72">1937 · 2027</text>
+   </g>
+  </svg>
+ </div>
+ <div class="card">
+  <h3 style="margin-top:0">Horizontal</h3>
+  <svg width="100%" viewBox="0 0 520 220" role="img" aria-label="Horizontal configuration">
+   <use href="#m90" x="20" y="44" width="142" height="118" color="currentColor"/>
+   <g fill="currentColor">
+    <text x="180" y="96" font-family="Domine,Georgia,serif" font-size="22" font-weight="600">Years of Powering</text>
+    <text x="180" y="124" font-family="Domine,Georgia,serif" font-size="22" font-weight="600">Forward</text>
+    <text x="180" y="152" font-family="Raleway,sans-serif" font-size="13" font-weight="600"
+          letter-spacing="3" opacity=".7">1937 · 2027</text>
+   </g>
+  </svg>
+ </div>
+</div>
+
+<h3>Why these typefaces</h3>
+<p class="note">The supporting type is set in <b>Domine</b> and <b>Raleway</b>, because
+those are the two families your own site loads from Google Fonts. Your stylesheet also
+references a third, <code>--tme-ff-articulat-cf</code>, served from an Adobe Fonts kit.
+If Articulat CF is the brand face, the anniversary type should be set in it instead,
+and Adobe Fonts licensing covers the commercial use your brief requires. That is a
+five-minute confirmation, not a redesign.</p>
+</section>
+
+<!-- ============ STRESS TEST ============ -->
+<section id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+<h2>It has to survive a polo and a bill</h2>
+<p class="note">You named five surfaces: a billboard, a website header, a member bill,
+an employee polo and a social graphic. The polo is the hard one. Embroidery cannot hold
+a fine negative gap, so a bolt cut through the zero fills in with thread and the mark
+turns to mud. The answer is not to abandon the bolt. It is to ship a second cut of the
+same mark for small and stitched applications.</p>
+
+<div class="card">
+<h3 style="margin-top:0">The same mark, six sizes, bolt version</h3>
+<div class="row">
+ <div class="sizebox"><svg width="170" height="141" viewBox="-8 -8 316 262"><use href="#m90" color="currentColor"/></svg><div class="n">billboard / signage</div></div>
+ <div class="sizebox"><svg width="104" height="86" viewBox="-8 -8 316 262"><use href="#m90" color="currentColor"/></svg><div class="n">web header</div></div>
+ <div class="sizebox"><svg width="64" height="53" viewBox="-8 -8 316 262"><use href="#m90" color="currentColor"/></svg><div class="n">print ad</div></div>
+ <div class="sizebox"><svg width="40" height="33" viewBox="-8 -8 316 262"><use href="#m90" color="currentColor"/></svg><div class="n">bill insert</div></div>
+ <div class="sizebox"><svg width="26" height="22" viewBox="-8 -8 316 262"><use href="#m90" color="currentColor"/></svg><div class="n">social avatar</div></div>
+ <div class="sizebox"><svg width="17" height="14" viewBox="-8 -8 316 262"><use href="#m90" color="currentColor"/></svg><div class="n">embroidery</div></div>
+</div>
+<p class="note" style="margin:18px 0 0">Watch the two smallest. The bolt stops being a
+bolt and becomes a nick in the zero.</p>
+</div>
+
+<div class="card" style="margin-top:16px">
+<h3 style="margin-top:0">Small cut: the bolt is removed below 14 mm</h3>
+<div class="row">
+ <div class="sizebox"><svg width="40" height="33" viewBox="-8 -8 316 262"><use href="#m90s" color="currentColor"/></svg><div class="n">bill insert</div></div>
+ <div class="sizebox"><svg width="26" height="22" viewBox="-8 -8 316 262"><use href="#m90s" color="currentColor"/></svg><div class="n">social avatar</div></div>
+ <div class="sizebox"><svg width="17" height="14" viewBox="-8 -8 316 262"><use href="#m90s" color="currentColor"/></svg><div class="n">embroidery</div></div>
+</div>
+<p class="note" style="margin:18px 0 0">Same proportions, same weight, same silhouette.
+The reader never notices the swap, which is the point. This is a documented rule in the
+usage guide, not a judgement call made by whoever is laying out the bill that month.</p>
+</div>
+
+<div class="card" style="margin-top:16px">
+<h3 style="margin-top:0">Touchstone clear space</h3>
+<p class="note">Touchstone's brand book sets a minimum buffer of a quarter inch around
+the logo, and the gap between co-op and endorsement marks is specified as no less than
+the height of the "T" in Touchstone. Your stacked lockup already runs four tiers:
+monogram, name, rule, endorsement. The anniversary mark is a fifth element, so it gets
+its own clear-space rule rather than being wedged into the existing one.</p>
+<svg width="100%" viewBox="0 0 560 196" role="img" aria-label="Clear space diagram">
+ <rect x="28" y="12" width="226" height="168" fill="none" stroke="currentColor"
+       stroke-width="1.5" stroke-dasharray="5 4" opacity=".45"/>
+ <use href="#m90" x="66" y="34" width="150" height="124" color="currentColor"/>
+ <g fill="currentColor" opacity=".55" font-family="Raleway,sans-serif" font-size="11.5" font-weight="600">
+  <text x="24" y="12">clear space = cap height of the 9, all four sides</text>
+  <text x="310" y="56">Minimum sizes, this mark</text>
+ </g>
+ <g fill="currentColor" font-family="Raleway,sans-serif" font-size="12.5">
+  <text x="310" y="82">Bolt cut      14 mm / 40 px wide</text>
+  <text x="310" y="106">Small cut     8 mm / 22 px wide</text>
+  <text x="310" y="130">Embroidery    small cut only, 1 colour</text>
+  <text x="310" y="154">Never         below 8 mm at any size</text>
+ </g>
+</svg>
+<p class="note" style="margin:14px 0 0"><b>Note on the quarter inch.</b> Touchstone's own
+pages give the buffer as 0.25 inch in one place and 25 px in another, which are not the
+same thing. The usage guide will carry whichever the current brand book states, and that
+is worth confirming with whoever owns your Touchstone relationship before anything goes
+to a sign shop.</p>
+</div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section id="p3" role="tabpanel" aria-labelledby="t3" hidden>
+<h2>Three things your own brand already decided</h2>
+
+<h3>1. The bolt is spent</h3>
+<p class="note">Your brief says it plainly:</p>
+<blockquote>"Don't overdo the electricity theme. One clever, beautifully integrated
+electrical reference is better than five literal ones."</blockquote>
+<p class="note">You are right, and the one has already been spent. The WH monogram is two
+letters joined by a lightning bolt in negative space. Any 90 that introduces a bolt of
+its own puts two in the same lockup, and the second one always looks like the decoration
+you asked not to have. Inheriting the existing bolt costs nothing and reads as
+continuity instead of repetition.</p>
+
+<h3>2. WH has no brand colour of its own</h3>
+<p class="note">Four colours repeat through whe.org's stylesheet. All four belong to the
+Touchstone Energy mark in your lockup, not to WH. Your own monogram is black.</p>
+<div class="swatches" style="margin-bottom:9px">
+ <i style="background:#d73647"></i><i style="background:#008457"></i>
+ <i style="background:#005a9c"></i><i style="background:#f8991d"></i>
+</div>
+<p class="note"><code>#d73647</code> <code>#008457</code> <code>#005a9c</code>
+<code>#f8991d</code> · read from your own CSS. A full-colour anniversary mark would add
+a fifth colour next to those four, and Touchstone's brand book does not permit recolouring
+their mark to accommodate it. <b>So the recommendation is a single-colour mark with an
+optional duotone,</b> which is also the treatment that survives a bill insert and a
+stitched polo. Your "full colour" option is the one I would argue you out of.</p>
+
+<h3>3. The lockup is already four tiers tall</h3>
+<div class="card" style="padding:16px 22px">
+ <table>
+  <thead><tr><th>Tier</th><th>Element</th><th>Can it move</th></tr></thead>
+  <tbody>
+   <tr><td>1</td><td>WH monogram, with the bolt</td><td><span class="pill p-bad">fixed, registered</span></td></tr>
+   <tr><td>2</td><td>Wright-Hennepin Cooperative Electric Association</td><td><span class="pill p-bad">fixed</span></td></tr>
+   <tr><td>3</td><td>Rule</td><td><span class="pill p-warn">structural</span></td></tr>
+   <tr><td>4</td><td>A Touchstone Energy® Cooperative + four-figure mark</td><td><span class="pill p-bad">licensed, endorser format</span></td></tr>
+   <tr><td>5</td><td><b>90th anniversary mark</b></td><td><span class="pill p-ok">the only free element</span></td></tr>
+  </tbody>
+ </table>
+</div>
+<p class="note" style="margin-top:14px">Which is why the anniversary mark is designed to
+stand <b>alone</b> and sit <b>beside</b> the existing lockup, never inside it. It carries
+the year span and the tagline by itself, so a bill insert can run the anniversary mark
+only and a building sign can run both with proper separation.</p>
+
+<h3>What I have not seen</h3>
+<p class="note">Your vector originals. Everything here is measured off the PNGs on your
+website, so the bolt's exact angle, the monogram's stroke weights and the real clear-space
+ratios are approximations. First task on day one is setting them exactly from your source
+art. I would rather say that than imply this is already production-matched.</p>
+</section>
+
+<!-- ============ OTHER DIRECTIONS ============ -->
+<section id="p4" role="tabpanel" aria-labelledby="t4" hidden>
+<h2>The other two directions, as thinking</h2>
+<p class="note">Your brief asks for two to three distinctly different concepts, and that
+is the paid work rather than something to give away here. These are the two I would take
+forward alongside the inherited bolt, described so you can tell me now if one is wrong.</p>
+
+<div class="grid g2">
+ <div class="card">
+  <h3 style="margin-top:0">Two · Nine decades, one line</h3>
+  <svg width="100%" viewBox="0 0 300 150" role="img" aria-label="Sketch: continuous line">
+   <g fill="none" stroke="currentColor" stroke-width="3" opacity=".75">
+    <path d="M20 118 C 60 118, 60 34, 100 34 C 140 34, 140 118, 180 118 C 220 118, 220 34, 262 34"/>
+    <circle cx="100" cy="34" r="4" fill="currentColor" stroke="none"/>
+    <circle cx="180" cy="118" r="4" fill="currentColor" stroke="none"/>
+   </g>
+   <text x="20" y="144" font-family="Raleway,sans-serif" font-size="11" fill="currentColor" opacity=".55">one unbroken conductor, nine marked decades</text>
+  </svg>
+  <p class="note" style="margin:10px 0 0">The 9 and the 0 drawn as a single unbroken
+  line, the way a transmission line runs between poles, with nine subtle nodes along it
+  for the decades. Reads as continuity and service rather than energy. Quietest of the
+  three, and the strongest on a building sign.</p>
+ </div>
+ <div class="card">
+  <h3 style="margin-top:0">Three · The span</h3>
+  <svg width="100%" viewBox="0 0 300 150" role="img" aria-label="Sketch: 1937 to 2027 span">
+   <g stroke="currentColor" fill="none" stroke-width="3" opacity=".75">
+    <path d="M24 100 L24 46 M276 100 L276 46"/>
+    <path d="M24 56 C 110 94, 190 94, 276 56"/>
+    <path d="M24 72 C 110 108, 190 108, 276 72"/>
+   </g>
+   <g font-family="Raleway,sans-serif" font-size="12" fill="currentColor" opacity=".65">
+    <text x="18" y="124">1937</text><text x="252" y="124">2027</text>
+   </g>
+   <text x="18" y="144" font-family="Raleway,sans-serif" font-size="11" fill="currentColor" opacity=".55">the catenary between two poles</text>
+  </svg>
+  <p class="note" style="margin:10px 0 0">The 90 sits inside the natural curve a
+  conductor makes between two poles, a catenary. Two dates anchor the ends. Warmest and
+  most literal of the three, and the one most at risk of the "industrial" note you warned
+  against, so it would be drawn very lightly or not at all.</p>
+ </div>
+</div>
+
+<h3>What I would want to know first</h3>
+<ul>
+ <li><b>Is Articulat CF the brand face</b>, and do you hold a licence that covers logo
+ artwork. Logo use is often separate from web use.</li>
+ <li><b>Who owns the Touchstone relationship</b> at WH, and which brand book version
+ they work from.</li>
+ <li><b>Is the anniversary mark used with the main logo or instead of it</b> on a given
+ piece. That one decision changes every file in the deliverable list.</li>
+ <li><b>Who stitches your apparel.</b> Their minimum stitch width sets the small cut's
+ floor, and it is better to ask them than to guess at 8 mm.</li>
+</ul>
+
+<footer>Built 4 November 2026 from public sources only: whe.org HTML, its stylesheets and
+its logo files, plus the Touchstone Energy brand book's published guidance. The WH
+monogram and the Touchstone mark are not reproduced here; their geometry is referenced
+only in description. All artwork on this page is original and drawn for this study.</footer>
+</section>
+</div>
+
+<script>
+(function(){
+"use strict";
+var tabs=[].slice.call(document.querySelectorAll('nav [role=tab]'));
+function show(id){tabs.forEach(function(t){var s=t.id===id;
+ t.setAttribute('aria-selected',s?'true':'false');
+ document.getElementById(t.getAttribute('aria-controls')).hidden=!s;});}
+tabs.forEach(function(t){t.addEventListener('click',function(){show(t.id);});});
+
+var root=document.documentElement,tg=document.getElementById('theme');
+function cur(){var a=root.getAttribute('data-theme');
+ return a||(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');}
+function paint(){tg.textContent=cur()==='dark'?'light':'dark';}
+tg.addEventListener('click',function(){
+ root.setAttribute('data-theme',cur()==='dark'?'light':'dark');paint();});
+paint();
+
+var stage=document.getElementById('stage1'), big=document.getElementById('bigmark');
+[].forEach.call(document.querySelectorAll('#treat button'),function(b){
+ b.addEventListener('click',function(){
+  [].forEach.call(document.querySelectorAll('#treat button'),function(x){
+   x.setAttribute('aria-pressed',x===b?'true':'false');});
+  var t=b.getAttribute('data-t');
+  stage.classList.toggle('dark',t==='rev');
+  if(t==='rev'){ big.style.color='#f4f2ee'; }
+  else if(t==='duo'){ big.style.color='#005a9c'; }
+  else { big.style.color=''; }
+ });
+});
+})();
+</script>
+
+</body>
+</html>
